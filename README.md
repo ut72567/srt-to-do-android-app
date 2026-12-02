@@ -1,6 +1,6 @@
 # SRT Todo
 
-A clean, lightweight Android Todo app built with Kotlin and Material Design 3, featuring an **About** section dedicated to the developer, **Shivansh Ranjan Tripathi**.
+**A clean, lightweight Android Todo app built with Kotlin and Material Design**.
 
 [![Build Debug APK](https://github.com/ut72567/srt-to-do-android-app/actions/workflows/android-apk.yml/badge.svg)](https://github.com/ut72567/srt-to-do-android-app/actions/workflows/android-apk.yml)
 
