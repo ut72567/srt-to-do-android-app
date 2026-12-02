@@ -1,4 +1,5 @@
- name:Build Debug APK
+# SRT Todo Debug APK Workflow
+name: Build Debug APK
 
 on:
   push:
